@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="archive" content="data/a04f1284417cc52caf58a982ae2f3bea23e20028.bin">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<title>The Family Archive</title>
+<style>
+:root{background:#f9f7f1;color:#193f35;font:18px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;padding:clamp(24px,6vh,80px) 20px}
+main{width:min(100%,478px);text-align:center}
+img{display:block;width:clamp(164px,35vh,275px);margin:0 auto 8px}
+small{font-size:13px;letter-spacing:.22em;color:#576d62;font-weight:650;text-transform:uppercase}
+h1{font:normal clamp(32px,6.6vw,52px)/1.1 Georgia,serif;letter-spacing:-.045em;margin:.27em 0 .35em}
+p{margin:0 auto 23px;max-width:39ch;color:#495d57;font-size:17px}
+form{margin:0 auto;text-align:left;max-width:412px;background:#fffefa;border-radius:19px;padding:clamp(16px,4vw,25px);border:1px solid #e1e2d8;box-shadow:0 12px 38px #35301a09}
+input,button{display:block;width:100%;font:inherit;border-radius:10px;padding:12px 14px;border:1px solid #879991;background:white;color:inherit}
+input{margin:8px auto 14px}button{background:#204c40;color:#fff;cursor:pointer;font-weight:620;border:0}button:hover{background:#12382f}button:disabled{opacity:.7;cursor:progress}
+label{font-weight:650;font-size:16px}
+:focus-visible{outline:3px solid #b58a53;outline-offset:4px}
+[hidden]{display:none!important}#status{font-size:16px;margin:1em 0;color:#275948;text-align:center;max-width:none}
+#status:empty{display:none}#status.error{color:#962d1d}form p{font-size:15px;margin:14px 0 0}
+</style>
+</head>
+<body>
+<main>
+<img src="mark.svg" alt="">
+<small>Private collection</small>
+<h1>The Family Archive</h1>
+<p id="welcome">Open the private link your family sent you, or paste it below.</p>
+<form id="entry">
+<label for="access">Family link or access code</label>
+<input id="access" type="password" autocomplete="off" required spellcheck="false" autocorrect="off" autocapitalize="none" placeholder="Paste here">
+<button id="open" type="submit">Open family tree &nbsp; →</button>
+<p>This site remembers your access in this tab. Use the family link again on another device.</p>
+</form>
+<p role="status" aria-live="polite" id="status"></p>
+<noscript>Turn on JavaScript to open this archive.</noscript>
+</main>
+<script src="unlock.js"></script></body></html>
