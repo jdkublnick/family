@@ -1,57 +1,46 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow,noarchive">
-<meta name="referrer" content="no-referrer">
-<meta name="invitation-check" content="gfdc0cXjpamXsjmMZZA3B8RWoEyM-WV3RpRlHGQNY0eLolZAJwCHZ9ckon8YBF33">
-<meta name="archive" content="data/3cae92baaddb284ef379cc38589fd7643e35a184.bin">
-<link rel="icon" href="mark.svg" type="image/svg+xml">
-<title>The Family Archive</title>
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="edition" content="family-open-31"><link rel="icon" type="image/svg+xml" href="mark.svg"><script>
+(()=>{
+ const u=new URL('./',location.href);
+ const h=location.hash;
+ if(/^#(?:open|invite)=/.test(h)){
+  const view=new URLSearchParams(h.slice(1)).get('view')||'home';
+  history.replaceState(null,'',location.pathname+location.search+'#'+(/^[a-zA-Z0-9_-]{1,100}$/.test(view)?view:'home'))
+ }
+ try{
+  for(const k of ['family.v1.'+u.pathname,'family.tab.v2.'+u.pathname,'family.tab.v2.'+u.pathname+'.pending'])sessionStorage.removeItem(k);
+  localStorage.removeItem('family.invite.v2.'+u.pathname)
+ }catch{}
+ if('serviceWorker' in navigator)navigator.serviceWorker.getRegistration(u.href).then(r=>{
+  if(r&&r.scope===u.href&&r.active?.scriptURL===new URL('worker.js',u).href)return r.unregister()
+ }).catch(()=>{})
+})();
+</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Two women named Harriet West | Kublnick &amp; McConnell</title>
 <style>
-:root{background:#f9f7f1;color:#193f35;font:18px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;padding:clamp(24px,6vh,80px) 20px}
-main{width:min(100%,478px);text-align:center}
-img{display:block;width:clamp(164px,35vh,275px);margin:0 auto 8px}
-small{font-size:13px;letter-spacing:.22em;color:#576d62;font-weight:650;text-transform:uppercase}
-h1{font:normal clamp(32px,6.6vw,52px)/1.1 Georgia,serif;letter-spacing:-.045em;margin:.27em 0 .35em}
-p{margin:0 auto 23px;max-width:39ch;color:#495d57;font-size:17px}
-form{margin:0 auto;text-align:left;max-width:412px;background:#fffefa;border-radius:19px;padding:clamp(16px,4vw,25px);border:1px solid #e1e2d8;box-shadow:0 12px 38px #35301a09}
-input,button{display:block;width:100%;font:inherit;border-radius:10px;padding:12px 14px;border:1px solid #879991;background:white;color:inherit}
-input{margin:8px auto 14px}button{background:#204c40;color:#fff;cursor:pointer;font-weight:620;border:0}button:hover{background:#12382f}button:disabled{opacity:.7;cursor:progress}
-label{font-weight:650;font-size:16px}
-:focus-visible{outline:3px solid #b58a53;outline-offset:4px}
-[hidden]{display:none!important}#status{font-size:16px;margin:1em 0;color:#275948;text-align:center;max-width:none}
-#status:empty{display:none}#status.error{color:#962d1d}form p{font-size:15px;margin:14px 0 0}
-#trust{display:flex;align-items:flex-start;gap:10px;margin:0 0 18px;cursor:pointer;font-weight:500;font-size:15px}
-#remember{width:20px;height:20px;flex-shrink:0;accent-color:#204c40;margin:1px 0}
-details{font-size:15px;margin:18px 0 2px}
-summary{cursor:pointer;text-align:center;color:#295441;font-weight:600}
-#forget{background:none;color:#3d5e55;font-size:15px;text-decoration:underline;font-weight:500;margin:10px 0 -6px}
-#useLink{font-size:16px;background:#e7efe8;color:#214d3d}
-img{width:clamp(134px,24vh,207px)}
-#linkfield{font-size:16px}
-</style>
-</head>
-<body>
-<main>
-<img src="mark.svg" alt="">
-<small>Private collection</small>
-<h1>The Family Archive</h1>
-<p id="welcome">Enter your family access code.</p>
-<form id="entry">
-<label for="access">Family access code</label>
-<input id="access" type="password" autocomplete="current-password" required spellcheck="false" autocorrect="off" autocapitalize="none" placeholder="Enter code">
-<label id="trust"><input type="checkbox" checked id="remember">Remember the invitation on this browser</label>
-<button id="open" type="submit">Open family archive &nbsp; →</button>
-<p id="help">You only need the invitation once if you save it on this browser.</p>
-<details id="paste"><summary>Paste a private family link</summary>
-<input id="linkfield" type="password" aria-label="Private invitation link" autocomplete="off" autocorrect="off" autocapitalize="none" placeholder="Paste your invitation">
-<button type="button" id="useLink">Use invitation</button></details>
-<button type="button" id="forget" hidden>Forget this browser</button>
-</form>
-<p role="status" aria-live="polite" id="status"></p>
-<noscript>Turn on JavaScript to open this archive.</noscript>
-</main>
-<script src="unlock.js?v=30"></script></body></html>
+*{box-sizing:border-box}body{background:#fbf9f4;color:#253f39;max-width:1080px;margin:0 auto;padding:24px 5vw 56px;font:18px/1.58 system-ui, sans-serif}
+a{color:#185749;text-decoration-thickness:1px;text-underline-offset:.19em;overflow-wrap:anywhere}a:hover{text-decoration-thickness:2px}a:focus-visible,summary:focus-visible{outline:3px solid #956834;outline-offset:4px}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;border-bottom:1px solid #d4dbcf;padding-bottom:20px;margin-bottom:36px}
+header b{font:24px Georgia}.big{font:clamp(39px,5vw,62px)/1.1 Georgia;letter-spacing:-.035em;margin:14px 0 22px}
+p{max-width:70ch;margin:0 0 18px}h2,h3{font:32px/1.2 Georgia;margin:12px 0}h3{font-size:26px}small,.tag{font-size:15px;color:#536b61;display:block}.tag{font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+main,.pages{display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr));margin:28px 0 36px}article{background:#e8efe8;padding:24px;border-radius:18px}article+article{background:#eee9de}
+.pages{grid-template-columns:repeat(3,minmax(0,1fr))}figure{margin:0}figcaption,details{font-size:17px;margin:12px 0}figcaption a{display:block;font-weight:600;padding-top:10px}
+.pic{position:relative;display:block;overflow:hidden;border-radius:6px}.pic img{width:100%;display:block}.pic span{position:absolute;border:2px solid #b46b14;box-shadow:0 0 0 800px #162a2436;background:#ffd4553b}
+summary{font-size:19px;cursor:pointer;font-weight:600;padding:15px 0}details{border-top:1px solid #cbd6ce;padding:0 2px 12px}li{margin:.85em 0}
+@media(max-width:730px){main,.pages{grid-template-columns:auto}.pic{max-width:400px}figcaption{margin-bottom:26px}body{font-size:17px}.big{font-size:40px}}
+</style></head><body>
+<header><b>Kublnick &amp; McConnell</b><a href="./index.html#person-59">← Harriet’s family tree</a></header>
+<div class="tag">Heather’s family · Linda’s branch</div>
+<h1 class="big">Two women named Harriet West</h1>
+<p>Lucy Goodson’s mother married in 1872. A family in Henderson County had a daughter with the same name who is listed as having died fifteen years earlier. That difference is why the two families are kept separate here.</p>
+<main><article><div class="tag">In the family tree</div><h2>Lucy’s mother</h2><p>Harriet West and Isaac Goodson married in Sequatchie County, Tennessee, on March 28, 1872. Their son John Thomas’s family entry gives her dates as about 1848 to 1894. In 1900, Isaac was raising Lucy and four of her siblings in Illinois.</p>
+<a href="https://tngenweb.org/sequatchie/1858-1874-marriage-records-by-groom/#:~:text=GOODSON%2C%20Isaac">Marriage register · pages 84–85</a><br><a href="https://ancestors.familysearch.org/en/LXQT-TJL">John Thomas Goodson’s family</a></article>
+<article><div class="tag">Henderson County</div><h2>Irvin and Mary’s daughter</h2><p>This Harriet was three in 1850. She does not appear with that household in 1860. Her mother’s FamilySearch entry gives September 5, 1857 as her death date. That date comes from the shared family tree. The census alone cannot tell us when she died.</p>
+<a href="https://ancestors.familysearch.org/en/LZYH-4LK">Mary Mitchell’s family</a><br><a href="https://ancestors.familysearch.org/en/LZYH-HXZ">Harriet’s separate entry</a></article></main>
+<h2>Following the Henderson County household</h2>
+<p>Open a page to enlarge it. The gold frame marks the family’s lines.</p>
+<div class="pages">
+<figure><h3>1850 · Henderson</h3><a class="pic" href="archive/mcrhn-258.jpg" target="_blank" rel="noopener" aria-label="Open full 1850 census image"><img alt="1850 census · West household" src="archive/mcrhn-258.jpg"><span style="left:15%;top:22.9%;width:61%;height:10%"></span></a><figcaption>Milton, Harriet and James appear just below Ervin and Mary West.<a href="https://archive.org/details/populationschedu0883unix/page/n258/mode/1up">Open the census roll</a></figcaption></figure>
+<figure><h3>1860 · Henderson</h3><a class="pic" href="archive/west-household-1860.jpg" target="_blank" rel="noopener" aria-label="Open full 1860 census image"><img alt="1860 census · West household" src="archive/west-household-1860.jpg"><span style="left:12.4%;top:30.7%;width:65.5%;height:15.9%"></span></a><figcaption>Household 299 includes seven children. The clerk used initials for their names. None is a girl of thirteen.<a href="https://archive.org/details/populationschedu1256unix/page/n50/mode/1up">Open the census roll</a></figcaption></figure>
+<figure><h3>1870 · Decatur</h3><a class="pic" href="archive/mcrdt-20.jpg" target="_blank" rel="noopener" aria-label="Open full 1870 census image"><img alt="1870 census · West household" src="archive/mcrdt-20.jpg"><span style="left:10%;top:73.8%;width:57%;height:8.8%"></span></a><figcaption>Mary now appears as Mary Timberlake. The children in her household have two surnames, West and Timberlake.<a href="https://archive.org/details/populationschedu1524unit/page/n20/mode/1up">Open the census roll</a></figcaption></figure></div>
+<details><summary>Irvin West and Mary Mitchell’s family</summary><p><b>Irvin Casey West</b> Irvin married Mary Mitchell in Henderson County, Tennessee, on January 6, 1841. Nine years later a census taker wrote his name as Ervin. Three children lived at home, Milton, Harriet and James.</p><p><b>Mary A. Mitchell</b> In 1850 Mary and Ervin West lived with three young children in Henderson County. Twenty years later she appears as Mary Timberlake in Decatur County. The children in her home carried both West and Timberlake as surnames.</p><p><b>Henry West</b> Henry West was the father of Irvin Casey West.</p><p><b>Nancy Lyle</b> Nancy Lyle was the mother of Irvin Casey West.</p><p><b>Charles Mitchell</b> Charles Mitchell was the father of Mary A. Mitchell.</p><p><b>Maria Painter</b> Maria Painter was the mother of Mary A. Mitchell.</p><p><b>Elijah West</b> Elijah was born in Worcester County, Maryland. The Palmore tree links him and Mary Williams to their son Henry, who went west with Nancy Lyle.</p><p><b>Mary Williams</b> Mary and Elijah West are listed together in a family Bible index. Their son Henry and his wife Nancy lived in Kentucky before moving to Tennessee.</p><p><b>George West</b> George was the father of Elijah West of Worcester County, Maryland. The family also used the name George Henry.</p><p><b>Sarah</b> Elijah’s mother appears under the name Sarah. Family trees give her two different surnames, Lowe and Rodney.</p><p><b>John Williams</b> John is listed in the family tree of Mary Williams, wife of Elijah West. His grandson Henry married Nancy Lyle.</p></details>
+<details><summary>Sources for the Henderson County family</summary><ol><li><a rel="noopener noreferrer" target="_blank" href="https://www.ancestry.com/search/collections/1030/?name=Harriet_West&amp;name_x=1_1&amp;spouse=Isaac_Goodson&amp;spouse_x=1_1">Irvin West in family trees</a><small>Ancestry · Family tree index</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://www.ancestry.com/search/collections/1030/?name=_&amp;child=Harriet_West&amp;child_x=1_1&amp;birth=1819&amp;birth_x=0-0-0_&amp;residence=_tennessee-usa_45&amp;residence_x=1-0-0_1-0">Irvin West in family trees</a><small>Ancestry · Family tree index</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://www.ancestry.com/search/collections/1030/?name=Irvin_West&amp;name_x=1_1&amp;spouse=Mary_Mitchell&amp;spouse_x=1_1">Irvin West in family trees</a><small>Ancestry · Family tree index</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://www.seekingmyroots.com/members/files/G007639.pdf#page=467">The West Family Register · Henry and Nancy’s son</a><small>Ancestry · Family tree index</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://www.ancestry.com/search/collections/1030/?name=_&amp;child=Harriet_West&amp;child_x=1_1&amp;birth=1821&amp;birth_x=0-0-0_&amp;residence=_tennessee-usa_45&amp;residence_x=1-0-0_1-0">Mary Mitchell and her West household</a><small>Ancestry · Family tree index</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://www.wikitree.com/wiki/Mitchell-47167">Mary Mitchell and her West household</a><small>Ancestry · Family tree index</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://www.familysearch.org/ark:/61903/1:1:MCDJ-V5C">Mary Mitchell and her West household</a><small>Ancestry · Family tree index</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://www.familysearch.org/ark:/61903/1:1:MD85-CLC">Mary Mitchell and her West household</a><small>Ancestry · Family tree index</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://www.ancestry.com/search/collections/1030/?name=_&amp;child=Irvin+Casey_West&amp;child_x=1_1">Henry West · Irvin Casey West’s father</a><small>Ancestry · Family tree index</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://www.ancestry.com/search/collections/1030/?name=Mary_Mitchell&amp;name_x=1_1&amp;spouse=Irvin_West&amp;spouse_x=1_1&amp;father=Charles_Mitchell&amp;father_x=1_1">Charles Mitchell · Mary A. Mitchell’s father</a><small>Ancestry · Family tree index</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://www.ancestry.com/search/collections/1030/?name=Charles_Mitchell&amp;name_x=1_1&amp;spouse=Maria_Painter&amp;spouse_x=1_1&amp;child=Mary_Mitchell&amp;child_x=1_1">Charles Mitchell · Mary A. Mitchell’s father</a><small>Ancestry · Family tree index</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://www.ancestry.com/search/collections/1030/?name=_&amp;child=Mary+A_Mitchell&amp;child_x=1_1&amp;birth=1788&amp;birth_x=0-0-0_">Charles Mitchell · Mary A. Mitchell’s father</a><small>Ancestry · Family tree index</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://www.ancestry.com/search/collections/1030/?name=Mary_Mitchell&amp;name_x=1_1&amp;spouse=Irvin_West&amp;spouse_x=1_1&amp;mother=Maria_&amp;mother_x=1_1">Maria Painter · Mary A. Mitchell’s mother</a><small>Ancestry · Family tree index</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://www.ancestry.com/search/collections/1030/?name=Maria_Painter&amp;name_x=1_1&amp;spouse=Charles_Mitchell&amp;spouse_x=1_1&amp;child=Mary_Mitchell&amp;child_x=1_1">Maria Painter · Mary A. Mitchell’s mother</a><small>Ancestry · Family tree index</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://www.ancestry.com/search/collections/1030/?name=Henry_West&amp;name_x=1_1&amp;spouse=Nancy_Lyle&amp;spouse_x=1_1&amp;father=Elijah_West&amp;father_x=1_1&amp;mother=Mary_Williams&amp;mother_x=1_1&amp;child=Irvin_West&amp;child_x=1_1">Henry West and his parents</a><small>Ancestry · Family trees</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/W/WEST.pdf#page=59">Elijah and Mary in the Bible index</a><small>Family Bible Preservation Project · West · page 59</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://www.ancestry.com/search/collections/1030/?name=Elijah_West&amp;name_x=1_1&amp;spouse=Mary_Williams&amp;spouse_x=1_1&amp;father=George_West&amp;father_x=1_1&amp;mother=Sarah_&amp;mother_x=1_0">Elijah West and his parents</a><small>Ancestry · Family trees</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://www.ancestry.com/search/collections/1030/?name=Mary_Williams&amp;name_x=1_1&amp;spouse=Elijah_West&amp;spouse_x=1_1&amp;father=John_Williams&amp;father_x=1_1&amp;child=Henry_West&amp;child_x=1_1">Three generations in Maryland and Kentucky</a><small>Ancestry · Family trees</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://archive.org/details/populationschedu0883unix/page/n258/mode/1up">Harriet between her brothers</a><small>1850 United States census · M432, roll 883, page 129, lines 5–9</small></li><li><a rel="noopener noreferrer" target="_blank" href="https://archive.org/details/populationschedu1524unit/page/n20/mode/1up">Two surnames under Mary’s roof</a><small>1870 United States census · M593, roll 1524, page 18, District 1</small></li></ol></details>
+<a href="./index.html#person-59">← Return to Lucy’s mother</a></body></html>
